@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Lecteur" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#141517</item>
+        <item name="android:statusBarColor">#141517</item>
+        <item name="android:navigationBarColor">#141517</item>
+    </style>
+</resources>
